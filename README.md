@@ -10,18 +10,18 @@
 # -*- coding: utf-8 -*-
 
 
-class AIMLEngineer:
+class SoftwareAndAIEngineer:
 
     def __init__(self):
         self.name = "Khin Kaung San Thu Tun (K)"
-        self.role = "AI/ML & Computer Vision Engineer"
+        self.role = "Software Engineer / AI/ML & Computer Vision Engineer"
         self.language_spoken = ["en_US", "my_MM"]
 
     def say_hi(self):
         print("Thanks for dropping by, hope you find some of my work interesting.")
 
 
-me = AIMLEngineer()
+me = SoftwareAndAIEngineer:
 me.say_hi()
 ```
 
@@ -31,6 +31,7 @@ me.say_hi()
 **Programming Languages:**
 
 ![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=6aa6f8)
+![Java](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=openjdk&logoColor=white&color=6aa6f8)
 ![JavaScript](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=6aa6f8)
 ![SQL](https://img.shields.io/badge/Code-SQL-informational?style=flat&logo=postgresql&logoColor=white&color=6aa6f8)
 
