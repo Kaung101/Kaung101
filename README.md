@@ -1,45 +1,37 @@
-<h1 align="center">Hi, I'm Khin Kaung San Thu Tun 👋</h1>
+# Hello there <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="80">
 
-<p align="center">
-  <strong>Data Science · Machine Learning · Computer Vision · Software Engineering</strong>
-</p>
+### Want to know who I am and what I build?
 
-<p align="center">
-  I turn complex problems and raw data into practical, data-driven solutions.
-</p>
+[![Explore my portfolio](https://img.shields.io/badge/Explore_my_portfolio-kaung101.github.io-FFD84D?style=for-the-badge&logo=googlechrome&logoColor=111111)](https://kaung101.github.io/)
 
 See my selected work across data science, machine learning, computer vision, and software engineering and learn how I turn complex problems into practical solutions.
 
-<p align="center">
-  <a href="https://kaung101.github.io/"><img src="https://img.shields.io/badge/See_who_I_am-Explore_my_portfolio-FFD84D?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Explore my portfolio"></a>
-  <a href="https://www.linkedin.com/in/khinkaungsanthutun/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-</p>
+![Profile views](https://komarev.com/ghpvc/?username=Kaung101&label=Profile%20views&color=6aa6f8&style=flat)
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kaung101&label=Profile%20views&color=1f883d&style=flat" alt="Profile views">
-</p>
+### A little bit about me... <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70">
 
-## About me
+```python
+#!/usr/bin/python
+# -*- coding: utf-8 -*-
 
-I'm a recent Computer Science graduate from **King Mongkut's University of Technology Thonburi (KMUTT)**, based in Bangkok and open to opportunities worldwide.
 
-- 🔭 Building data-driven applications, predictive models, and computer-vision systems
-- 📊 Interested in translating data into clear insights and useful decisions
-- 🧠 Exploring applied AI, machine learning, data analytics, and intelligent systems
-- 🤝 Open to data science, machine learning, computer vision, and software engineering roles
-- 🌐 [See my work, experience, and approach](https://kaung101.github.io/)
+class SoftwareAndAIEngineer:
 
-## Selected work
+    def __init__(self):
+        self.name = "Khin Kaung San Thu Tun (K)"
+        self.role = "Software Engineer / AI/ML & Computer Vision Engineer"
+        self.language_spoken = ["en_US", "my_MM"]
 
-| Project | What it does | Focus |
-|---|---|---|
-| [Myanmar Elyza Emotion-Aware Chatbot](https://github.com/Kaung101/Myanmar-Elyza-Emotion-Aware-Chatbot) | Classifies Burmese emotion and supports context-aware responses | NLP · Machine Learning |
-| [Guided Up](https://github.com/Kaung101/guided-up) | Helps turn a target career into a structured learning path | Intelligent Systems |
-| [Portfolio](https://github.com/Kaung101/Kaung101.github.io) | Presents my data, AI, computer-vision, and software projects | Web Engineering · Data Storytelling |
+    def say_hi(self):
+        print("Thanks for dropping by, hope you find some of my work interesting.")
 
-More case studies—including social-media analytics, helmet detection, TrueTint, and a voice reminder assistant—are available on [my portfolio](https://kaung101.github.io/#work).
 
-## Toolkit
+me = SoftwareAndAIEngineer()
+me.say_hi()
+```
+
+## Toolkit <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="65">
 
 **Languages & data**
 
@@ -64,18 +56,7 @@ More case studies—including social-media analytics, helmet detection, TrueTint
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## GitHub activity
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kaung101&theme=github" alt="Khin Kaung San Thu Tun's GitHub activity overview">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kaung101&theme=github" alt="Languages used across public repositories">
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kaung101&theme=github" alt="Recent GitHub contribution activity">
-</p>
-
-## Let's connect
+## Let's connect <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="55">
 
 Need a smarter approach to a complex problem? I'm always interested in discussing useful products, meaningful data, and opportunities to build something that works in the real world.
 
