@@ -4,7 +4,7 @@
 
 [![Explore my portfolio](https://img.shields.io/badge/Explore_my_portfolio-kaung101.github.io-FFD84D?style=for-the-badge&logo=googlechrome&logoColor=111111)](https://kaung101.github.io/)
 
-See my selected work across data science, machine learning, computer vision, and software engineering—and learn how I turn complex problems into practical solutions.
+See my selected work across data science, machine learning, computer vision, and software engineering and learn how I turn complex problems into practical solutions.
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME)
 [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
